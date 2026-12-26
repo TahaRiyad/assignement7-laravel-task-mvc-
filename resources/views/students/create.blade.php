@@ -1,1 +1,12 @@
-@extends('layouts.app') @section('title','Add Student') @section('content')<h1>Add Student</h1>@if($courses->isEmpty())<div class="alert alert-warning">Create a course first before registering students. <a href="{{ route('courses.create') }}">Add course</a></div>@endif<div class="card"><div class="card-body"><form method="POST" action="{{ route('students.store') }}">@include('students._form',['button'=>'Register Student'])</form></div></div>@endsection
+@extends('layouts.app')
+@section('title', 'Add Student')
+@section('content')
+    <h1>Add Student</h1>
+    <div class="card">
+        <div class="card-body">
+            <form method="POST" action="{{ route('students.store') }}">
+                @include('students._form', ['button' => 'Register Student'])
+            </form>
+        </div>
+    </div>
+@endsection

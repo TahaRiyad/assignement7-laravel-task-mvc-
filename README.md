@@ -49,3 +49,10 @@ php artisan test
 ```
 
 The application starts empty; add courses first, then register students.
+
+## Notes
+
+- Course deletion is blocked while students are registered in the course.
+- Student email addresses are stored in lowercase and must be unique.
+- The web root should point to the `public` directory in production. The included root `.htaccess` is for the local XAMPP subfolder setup and blocks direct access to application files outside `public`.
+- Keep `.env` private and set `APP_DEBUG=false` outside local development.
