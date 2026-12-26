@@ -27,7 +27,7 @@ Laravel assignment application for managing training courses and student registr
 ```bash
 composer install
 php artisan key:generate
-php artisan migrate
+php artisan migrate --seed
 ```
 
 4. Run with XAMPP/Apache by opening the project's `public` directory, for example:

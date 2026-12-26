@@ -11,6 +11,6 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // Courses and students are entered through the application.
+        $this->call(TrainingCenterSeeder::class);
     }
 }
